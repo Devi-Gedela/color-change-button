@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f0f0;
+  transition: background 0.4s ease-in-out;
+}
+
+.colorBox {
+  text-align: center;
+}
+
+#colorBtn {
+  padding: 14px 28px;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #222;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+#colorBtn:hover {
+  transform: scale(1.1);
+  background: #444;
+}
